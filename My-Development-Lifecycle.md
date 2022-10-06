@@ -18,6 +18,10 @@ Ook heb ik samen met onze groep een debriefing voor de opdrachtgever geschreven.
 
 ***
 
+Voor het ontwerpen van het online platform voor de stekjesbieb ben ik begonnen met een aantal idee schetsen te maken. Deze schetsen zijn gebaseerd op het ruil-proces van een stekje. (Zie de bijlage hieronder). Uiteindelijk heb ik gekozen voor ontwerp 3.
+
+![8-idee-schetsen-stekjesbieb](https://user-images.githubusercontent.com/112861375/194283615-8f716600-9164-489a-b3ee-60feb8209d58.png)
+
 ### Bouwen
 
 ***
